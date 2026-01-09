@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Book  Appointment - <span id ="doctor"></span></h1>
+    </header>
+    <main>
+        <section>
+            <form onsubmit="return confirmAppointment()">
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <td><input type="text" id="pname"></td>
+
+                    </tr>
+                    <tr>
+                        <th>Age</th>
+                        <td><input type="number" id="age"></td>
+                    </tr>
+                    <tr>
+                        <th>Date</th>
+                        <td><input type="date" id="appointmentdate"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" align="center">
+                            <button>submit</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+
+            
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById("doctor").innerHTML = localStorage.getItem("doctor")
+    </script>
+    
+</body>
+</html>
