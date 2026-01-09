@@ -5,21 +5,28 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div align="right">
+        Select language / భాషను ఎంచుకోండి
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('te')">తెలుగు</button>
+    </div>
     <header>
-        <h1> My Virtual Hospital</h1>
-        <p>online health Assistance (Educations)</p>
+        <h1 id = "title"> My Virtual Hospital</h1>
+        <p  id="desc">online health Assistance (Educations)</p>
     </header>
     <main>
         <section>
-            <h2 >Welcome</h2>
-            <p>This Virtual hospital helps you assess symptoms severity and book appointments.</p>
+            <h2 id="welcome">Welcome</h2>
+            <p id="p">This Virtual hospital helps you assess symptoms severity and book appointments.</p>
             <a href="symptoms.html">
-                <button>start health Check</button>
+                <button id="start">start health Check</button>
             </a>
         </section>
     </main>
     <footer>
-        <p>&#9888; Polepalli : Anil Kumar &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25kp5A6110</p>
+        <p id="footer">&#9888; Polepalli : Anil Kumar &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25kp5A6110</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
