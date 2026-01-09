@@ -74,6 +74,35 @@ function confirmAppointment() {
    return false
 
 }
+// Language selection data
+const languagedata = {
+     en: {
+      title : "My Virtual Hospital",
+      desc:"online health Assistance (Educations_)",
+      start:"start health Check",
+      footer:"&#9888; Polepalli : Anil Kumar &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25kp5A6110",
+      welcome:"Welcome",
+      p :" This Virtual hospital helps you assess symptoms severity and book appointments."
+   },
+   te: {
+      title :"నా వర్చువల్ హాస్పిటల్",
+      desc:"ఓన్లైన్ హెల్త్ అసిస్టన్స్ (ఈడుకేషన్స్)",
+      start:"హెల్త్ చెక్ పని ప్రారంభించడం",
+      footer:"&#9888; పోలేపల్లి : అనిల్ కుమార్ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 25kp5A6110",
+      welcome:"స్వాగతం",
+      p :"ఈ వర్చువల్ హాస్పిటల్ మీకు లక్షణాల తీవ్రతను అంచనా వేయడంలో మరియు అపాయింట్‌మెంట్‌లను బుక్ చేయడంలో సహాయపడుతుంది."
+   }
+}
+
+function setLanguage(lang) {
+   document.getElementById("title").innerHTML = languagedata[lang].title
+   document.getElementById("desc").innerHTML = languagedata[lang].desc
+   document.getElementById("start").innerHTML = languagedata[lang].start
+   document.getElementById("footer").innerHTML = languagedata[lang].footer
+   document.getElementById("welcome").innerHTML = languagedata[lang].welcome
+   document.getElementById("p").innerHTML = languagedata[lang].p
+}
+
       
    
    
